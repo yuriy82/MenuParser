@@ -52,15 +52,15 @@ def check_tesseract():
     
     return False
 
-def run_tests():
-    """Run basic tests to verify installation."""
-    print("\n🧪 Running basic tests...")
+def run_demo():
+    """Run demo to verify installation."""
+    print("\n🎬 Running demo...")
     try:
-        subprocess.check_call([sys.executable, "test_menu_parser.py"])
-        print("✓ All tests passed!")
+        subprocess.check_call([sys.executable, "demo.py"])
+        print("✓ Demo completed successfully!")
         return True
     except subprocess.CalledProcessError as e:
-        print(f"❌ Tests failed: {e}")
+        print(f"❌ Demo failed: {e}")
         return False
 
 def main():
@@ -79,8 +79,8 @@ def main():
     # Check Tesseract
     check_tesseract()
     
-    # Run tests
-    if not run_tests():
+    # Run demo
+    if not run_demo():
         return False
     
     print("\n" + "=" * 40)

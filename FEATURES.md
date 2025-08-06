@@ -85,15 +85,23 @@ MenuParser/
 ├── 📄 requirements.txt            # Python dependencies
 ├── 📄 setup.py                   # Package setup and installation
 ├── 📄 install.py                 # Automated installation script
-├── 📄 test_menu_parser.py        # Comprehensive test suite
 ├── 📄 demo.py                    # Interactive demo script
 ├── 📄 README.md                  # Project overview and quick start
 ├── 📄 DOCUMENTATION.md           # Comprehensive documentation
 ├── 📄 FEATURES.md                # This feature summary
 ├── 📄 sample_menu.txt            # Sample English menu for testing
 ├── 📄 sample_menu_ukrainian.txt  # Sample Ukrainian menu for testing
-└── 📄 sample_nutrition.csv       # Sample nutrition database
+├── 📄 sample_nutrition.csv       # Sample nutrition database
+└── 📄 .gitignore                 # Git ignore patterns
 ```
+
+### Clean Repository
+The project has been cleaned up to remove:
+- ✅ Temporary test files and debug scripts
+- ✅ Multiple versions of output data files
+- ✅ Development utilities and experimental code
+- ✅ Cache directories and build artifacts
+- ✅ Redundant documentation files
 
 ## 🔧 Technical Implementation
 

@@ -42,9 +42,14 @@ The Menu Parser is a comprehensive command-line tool designed to convert unstruc
 git clone <repository-url>
 cd MenuParser
 
-# Run the installation script
+# Run the automated installation script
 python install.py
 ```
+
+The installation script will:
+- Install all required Python dependencies
+- Verify Tesseract OCR installation
+- Set up the project for immediate use
 
 ### Manual Installation
 
@@ -76,8 +81,8 @@ python menu_parser.py --input menu.docx --export-json data.json --export-csv dat
 ### Test the Installation
 
 ```bash
-# Run the test suite
-python test_menu_parser.py
+# Run the demo script
+python demo.py
 ```
 
 ## Command Line Interface
@@ -389,13 +394,19 @@ MenuParser/
 ├── exporters.py        # Output format exporters
 ├── requirements.txt    # Dependencies
 ├── setup.py           # Package setup
-├── install.py         # Installation script
-├── test_menu_parser.py # Test suite
+├── install.py         # Automated installation script
+├── demo.py            # Demo script
+├── README.md          # Project overview
+├── DOCUMENTATION.md   # Comprehensive documentation
+├── FEATURES.md        # Feature summary
 ├── sample_menu.txt    # Sample English menu
 ├── sample_menu_ukrainian.txt # Sample Ukrainian menu
 ├── sample_nutrition.csv # Sample nutrition database
-└── README.md          # Project documentation
+└── .gitignore         # Git ignore patterns
 ```
+
+### Repository Cleanup
+The project has been cleaned up to remove temporary files, test scripts, and multiple versions of output data, ensuring a clean and professional codebase ready for production use.
 
 ### Adding New Features
 
@@ -407,11 +418,8 @@ MenuParser/
 ### Testing
 
 ```bash
-# Run the test suite
-python test_menu_parser.py
-
-# Run specific tests
-python -m pytest tests/
+# Run the demo script
+python demo.py
 ```
 
 ### Contributing

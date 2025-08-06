@@ -2,6 +2,8 @@
 
 A command-line tool for converting unstructured menu documents into structured meal plans with nutrition enrichment.
 
+> **Note**: This repository has been cleaned up to remove temporary files, test scripts, and multiple versions of output data, ensuring a clean and professional codebase ready for production use.
+
 ## Features
 
 ### Core Functionality (Must Have)
@@ -24,6 +26,17 @@ A command-line tool for converting unstructured menu documents into structured m
 
 ## Installation
 
+### Quick Installation
+```bash
+# Clone the repository
+git clone <repository-url>
+cd MenuParser
+
+# Run the automated installation script
+python install.py
+```
+
+### Manual Installation
 1. Clone the repository
 2. Install dependencies:
    ```bash
@@ -102,6 +115,26 @@ ingredient,carbs,protein,fat,unit
 chicken,0,25,3,100g
 salmon,0,22,13,100g
 oats,68,13,6,100g
+```
+
+## Project Structure
+
+```
+MenuParser/
+├── menu_parser.py              # Main CLI interface
+├── models.py                   # Data models and structures
+├── parsers.py                  # File format parsers
+├── exporters.py                # Output format exporters
+├── demo.py                     # Interactive demo script
+├── install.py                  # Automated installation script
+├── setup.py                    # Package setup
+├── requirements.txt            # Python dependencies
+├── README.md                   # This file
+├── DOCUMENTATION.md            # Comprehensive documentation
+├── FEATURES.md                 # Feature summary
+├── sample_menu.txt             # Sample English menu
+├── sample_menu_ukrainian.txt   # Sample Ukrainian menu
+└── sample_nutrition.csv        # Sample nutrition database
 ```
 
 ## License
